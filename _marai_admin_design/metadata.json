@@ -1,0 +1,6 @@
+{
+  "name": "مراعي - لوحة إدارة النظام",
+  "description": "لوحة التحكم الرئيسية لإدارة منصة مراعي للأسواق والمزادات والإعلانات في الوقت الفعلي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
